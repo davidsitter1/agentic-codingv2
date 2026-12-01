@@ -6,4 +6,6 @@
 - [x] **Preis berechnen:** Das Programm berechnet den Preis und addiert ihn zur Gesamtsumme.
 - [x] **Einkauf fortsetzen oder beenden:** Der Benutzer kann weitere Produkte wählen oder mit `0` beenden.
 - [x] **Gesamtsumme anzeigen:** Beim Beenden zeigt die App den Gesamtbetrag an.
-- [ ] **Ungültige Eingaben behandeln:** Ungültige Produktnummern oder Mengen verständlich ablehnen.
+- [x] **Ungültige Eingaben behandeln:** Ungültige Produktnummern oder Mengen verständlich ablehnen.
+- [x] **Einkaufsbon anzeigen:** Beim Beenden zeigt die App einen übersichtlichen Abschlussbon mit Zwischensumme und Endbetrag an.
+- [x] **Produktsortiment erweitern:** Käse, Nudeln und Saft mit Pfand können ausgewählt und korrekt berechnet werden.

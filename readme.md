@@ -14,14 +14,15 @@ Das Projekt soll so einfach wie möglich bleiben, damit Einsteiger den Code lese
 
 Vererbung, abstrakte Klassen, Interfaces, Collections, Streams, Frameworks und andere höhere Java-Sprachmittel werden nicht verwendet. Änderungen am Code werden auf Deutsch erklärt, einschließlich ihrer Aufgabe, der verwendeten Sprachkonzepte und eines kurzen Beispiels.
 
-## Geplanter Umfang
+## Aktueller Umfang
 
-Die erste Version verwendet wenige feste Produkte. Datenbank, Anmeldung, grafische Oberfläche und Speicherung sind nicht vorgesehen.
+Die fertige Konsolenanwendung enthält sechs feste Produkte: Apfel, Brot, Milch, Käse, Nudeln und Saft. Beim Saft werden Preis und Pfand korrekt berechnet. Die App zeigt nach jeder Auswahl die bisherige Gesamtsumme und am Ende einen übersichtlichen Einkaufsbon.
 
-Das Projekt enthält derzeit die Dokumentation. Der Java-Code wird in späteren Aufgaben entwickelt.
+Ungültige Produktnummern und Mengen kleiner oder gleich `0` werden verständlich abgelehnt. Datenbank, Anmeldung, grafische Oberfläche und Speicherung sind nicht vorgesehen.
 
 ## Projektdateien
 
 - `readme.md`: beschreibt das Projekt, den Autor und das Lernziel.
-- `features.md`: enthält die nummerierten, geplanten Funktionen.
+- `features.md`: enthält alle implementierten Funktionen mit Checkmarks.
+- `INFOSHEET.md`: erklärt Funktionen, Start und Bedienung der App.
 - `agents.md`: beschreibt die Regeln für Coding-Agenten bei der weiteren Entwicklung.
